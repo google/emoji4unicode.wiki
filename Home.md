@@ -1,0 +1,5 @@
+This project moved here from https://code.google.com/p/emoji4unicode/
+It had been developed there between 2008 and 2010 (with a few later updates) for organizing the data and generating charts for encoding Unicode symbol characters corresponding to the Japanese-cell-phone-carrier emoji.
+This project *completed* with the [addition of more than 600 emoji symbols to Unicode 6.0](http://blog.unicode.org/2010/10/unicode-version-60-support-for-popular.html). Another more than 100 emoji symbols were unified with characters that already existed in Unicode.
+
+This is the archive location for the emoji4unicode project. The few old wiki pages are [here](https://github.com/googlei18n/emoji4unicode/tree/wiki). More documentation was and is at https://sites.google.com/site/unicodesymbols/Home/emoji-symbols
